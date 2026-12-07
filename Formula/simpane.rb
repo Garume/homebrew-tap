@@ -1,8 +1,8 @@
 class Simpane < Formula
   desc "iOS Simulator in a Ghostty pane: live touch, scroll, keys and recording"
   homepage "https://simpane.garume.work"
-  url "https://github.com/Garume/simpane/releases/download/v0.1.0/simpane-0.1.0-macos-arm64.tar.gz"
-  sha256 "939e890364b1c3ee37ea910086959ca6a02524eb39728903313a454c49410aa6"
+  url "https://github.com/Garume/simpane/releases/download/v0.2.0/simpane-0.2.0-macos-arm64.tar.gz"
+  sha256 "2bff22ead1cc22fe6e9931f70611d88dd30bfb810942471e68a5e79aa581f3b7"
   license "MIT"
 
   depends_on arch: :arm64
